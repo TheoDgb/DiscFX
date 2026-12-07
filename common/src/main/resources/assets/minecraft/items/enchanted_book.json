@@ -1,0 +1,126 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:stored_enchantments",
+    "cases": [
+      {
+        "when": [
+          {
+            "discfx:aurora": 1
+          },
+          {
+            "discfx:confetti": 1
+          },
+          {
+            "discfx:dance_floor": 1
+          },
+          {
+            "discfx:dance_floor": 2
+          },
+          {
+            "discfx:disco_ball": 1
+          },
+          {
+            "discfx:disco_ball": 2
+          },
+          {
+            "discfx:equalizer": 1
+          },
+          {
+            "discfx:equalizer": 2
+          },
+          {
+            "discfx:euphoria": 1
+          },
+          {
+            "discfx:euphoria": 2
+          },
+          {
+            "discfx:fireflies": 1
+          },
+          {
+            "discfx:gloom": 1
+          },
+          {
+            "discfx:groove": 1
+          },
+          {
+            "discfx:groove": 2
+          },
+          {
+            "discfx:hologram": 1
+          },
+          {
+            "discfx:laser": 1
+          },
+          {
+            "discfx:laser": 2
+          },
+          {
+            "discfx:light_rain": 1
+          },
+          {
+            "discfx:mist": 1
+          },
+          {
+            "discfx:mist": 2
+          },
+          {
+            "discfx:moving_heads": 1
+          },
+          {
+            "discfx:moving_heads": 2
+          },
+          {
+            "discfx:pyro": 1
+          },
+          {
+            "discfx:pyro": 2
+          },
+          {
+            "discfx:shockwave": 1
+          },
+          {
+            "discfx:shockwave": 2
+          },
+          {
+            "discfx:smoke": 1
+          },
+          {
+            "discfx:smoke": 2
+          },
+          {
+            "discfx:spotlight": 1
+          },
+          {
+            "discfx:spotlight": 2
+          },
+          {
+            "discfx:strobe": 1
+          },
+          {
+            "discfx:strobe": 2
+          },
+          {
+            "discfx:tempo": 1
+          },
+          {
+            "discfx:tesla": 1
+          },
+          {
+            "discfx:tesla": 2
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "discfx:item/disc_enchanted_book"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/enchanted_book"
+    }
+  }
+}

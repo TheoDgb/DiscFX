@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.discfx.mist"
+  },
+  "supported_items": "#discfx:music_discs",
+  "primary_items": "#discfx:music_discs",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {
+    "base": 6,
+    "per_level_above_first": 12
+  },
+  "max_cost": {
+    "base": 36,
+    "per_level_above_first": 12
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "any"
+  ]
+}

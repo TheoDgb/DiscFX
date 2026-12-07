@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.discfx.disco_ball"
+  },
+  "supported_items": "#discfx:music_discs",
+  "primary_items": "#discfx:music_discs",
+  "weight": 10,
+  "max_level": 2,
+  "min_cost": {
+    "base": 5,
+    "per_level_above_first": 15
+  },
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "any"
+  ]
+}

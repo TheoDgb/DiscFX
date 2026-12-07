@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.discfx.hologram"
+  },
+  "supported_items": "#discfx:music_discs",
+  "primary_items": "#discfx:music_discs",
+  "weight": 8,
+  "max_level": 1,
+  "min_cost": {
+    "base": 4,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 34,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "any"
+  ]
+}

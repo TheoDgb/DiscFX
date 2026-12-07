@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.discfx.aurora"
+  },
+  "supported_items": "#discfx:music_discs",
+  "primary_items": "#discfx:music_discs",
+  "weight": 3,
+  "max_level": 1,
+  "min_cost": {
+    "base": 18,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 48,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 3,
+  "slots": [
+    "any"
+  ]
+}

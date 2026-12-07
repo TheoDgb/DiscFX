@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:book",
+    "D": "minecraft:diamond",
+    "S": "minecraft:nether_star",
+    "O": "minecraft:obsidian"
+  },
+  "pattern": [
+    " B ",
+    "DSD",
+    "OOO"
+  ],
+  "result": {
+    "id": "discfx:disc_enchanting_table",
+    "count": 1
+  }
+}

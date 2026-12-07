@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.discfx.dance_floor"
+  },
+  "supported_items": "#discfx:music_discs",
+  "primary_items": "#discfx:music_discs",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 13
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 13
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "any"
+  ]
+}
