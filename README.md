@@ -21,11 +21,10 @@ Each effect is an **enchantment you put on the disc**. Mix and match them to bui
   </tr>
 </table>
 
-<h3 align="center">
+<div align="center">
 
-  Disc FX is compatible with [URL Custom Discs](https://modrinth.com/plugin/url-custom-discs)!
-
-</h3>
+  ### Disc FX is compatible with [URL Custom Discs](https://modrinth.com/plugin/url-custom-discs)!
+</div>
 
 ## How it works
 
@@ -49,7 +48,7 @@ It only offers disc enchantments.
 
 ## Enchantments
 
-<img src="docs/media/disc-enchanted-book.png" alt="Disc enchanted book" style="image-rendering: pixelated;" width="50px">
+<img src="docs/media/disc-enchanted-book-x48.png" alt="Disc enchanted book">
 
 | Enchantment | Level | Effect |
 |---|---|---|
@@ -111,7 +110,7 @@ The tempo is saved on the disc itself and takes priority over the built-in one.
 
 ## Photosensitivity warning ⚠️
 
-The **Strobe** enchantment produces fast white flashes. Avoid it if you or your friends are sensitive to flashing lights.
+The **Strobe** enchantment on a disc produces rapid white flashes when it is played. Avoid it if you or your friends are sensitive to flashing lights.
 
 ## License
 
